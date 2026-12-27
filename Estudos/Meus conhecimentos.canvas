@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"482ed97337d341d9","type":"file","file":"Explicação logica de array for NODE.JS.md","x":480,"y":-28,"width":400,"height":400,"color":"4"},
+		{"id":"f530e1372a903057","type":"file","file":"Explicação parametro em array.map.md","x":-42,"y":480,"width":400,"height":400,"color":"4"},
+		{"id":"cf56f15e45da41e5","type":"file","file":"Explicação logica de array forEach NODE.JS.md","x":-42,"y":-28,"width":400,"height":400,"color":"4"},
+		{"id":"ed640da6b165ce9b","x":480,"y":480,"width":400,"height":400,"color":"4","type":"file","file":"Exemplo de como realizar a soma de um numero mais o numero anterior (sequência de Fibonacci).md"}
+	],
+	"edges":[
+		{"id":"006b1d277896e0ba","fromNode":"cf56f15e45da41e5","fromSide":"right","toNode":"482ed97337d341d9","toSide":"left"},
+		{"id":"3f8b95d4d14e36ab","fromNode":"cf56f15e45da41e5","fromSide":"bottom","toNode":"f530e1372a903057","toSide":"top"},
+		{"id":"630388d48d03ec5a","fromNode":"f530e1372a903057","fromSide":"right","toNode":"ed640da6b165ce9b","toSide":"left"},
+		{"id":"2ccc50f2a793ca19","fromNode":"482ed97337d341d9","fromSide":"bottom","toNode":"ed640da6b165ce9b","toSide":"top"},
+		{"id":"cc63f6acda95934b","fromNode":"482ed97337d341d9","fromSide":"left","toNode":"cf56f15e45da41e5","toSide":"right"},
+		{"id":"7427e412d8e0cc17","fromNode":"ed640da6b165ce9b","fromSide":"top","toNode":"482ed97337d341d9","toSide":"bottom"},
+		{"id":"3cdf547aa0d7567d","fromNode":"ed640da6b165ce9b","fromSide":"left","toNode":"f530e1372a903057","toSide":"right"},
+		{"id":"8022bbf1aa7338e8","fromNode":"f530e1372a903057","fromSide":"top","toNode":"cf56f15e45da41e5","toSide":"bottom"}
+	]
+}
